@@ -1,0 +1,4 @@
+substation_code,feeder_id,raw_notes
+SUB-01,FDR-102,"Transformer T1 oil level slightly low, minor seepage near Buchholz relay. Call +91 98200 11223"
+SUB-02,FDR-205,"Routine visual check on 11kV switchgear panel; normal temperatures and indicator status."
+SUB-03,FDR-309,"Feeder breaker tripped twice during peak evening load; urgent inspection requested by engineer@grid.example.com"
